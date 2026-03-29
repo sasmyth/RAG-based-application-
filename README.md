@@ -9,7 +9,7 @@ This project demonstrates deep understanding of document processing, semantic se
 
 - 📄 **Multi-document ingestion (PDF support)**
 - ✂️ **Semantic chunking pipeline**
-- 🔍 **FAISS-based vector search**
+- 🔍 **FAISS-based vector search*
 - 🧠 **Cross-encoder reranking (improves retrieval quality)**
 - 💬 **LLM-based answer generation (phi model via API)**
 - 📊 **User feedback system (rating-based evaluation)**
